@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
-  "title": "A Light Weight Multi-Distance fNIRS Dataset for Ball-Squeezing Task and Purposeful Motion Artifact Creation Task",
-  "description": "A multi-distance, high-density fNIRS dataset recorded over the motor cortex with a lightweight system that includes an accelerometer. Participants completed a resting-state recording, a bilateral ball-squeezing task, and a motion creation task with instructed head and facial movements to deliberately induce motion artifacts. The dataset supports work on short-separation regression, motion artifact correction, and diffuse optical tomography image reconstruction.",
-  "methods_description": "High-density multi-distance fNIRS was recorded over the motor cortex with auxiliary accelerometer data. The protocol had a 5-minute resting-state session, a ball-squeezing task for both hands (3 runs, jittered ISI of 5-15 s), and a motion creation task with six instructed movements (head tilts in four directions, eyebrow raising, saying 'hello'; ISI 5-10 s).",
+  "pipeline_stage": "enriched",
+  "title": "Open-access Multi-Distance fNIRS Dataset Generated During Ball-Squeezing and Motion-Artifact Induction Tasks",
+  "description": "Multi-distance, high-density functional near-infrared spectroscopy (fNIRS) recordings from 12 healthy adults over the motor cortex. Tasks include a 5-minute resting-state run, bilateral ball-squeezing runs, and a motion-artifact induction task with six instructed head and facial movements. The dataset supports development and evaluation of short-separation regression and motion-artifact correction methods.",
+  "methods_description": "High-density fNIRS with multi-distance channels covering the motor cortex, plus an accelerometer as auxiliary signal. Each session had one 5-minute resting-state run, three ball-squeezing runs with 5-15 s inter-stimulus intervals, and one motion-creation run (head tilts, eyebrow raising, saying 'hello') with 5-10 s intervals.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -12,7 +12,14 @@
     "von Lühmann, Alexander": {},
     "Ortega-Martinez, Antonio": {},
     "Boas, David": {},
-    "Yücel, Meryem": {}
+    "Yücel, Meryem": {},
+    "Shibo Zhou": {
+      "orcid": "0009-0009-8870-2157"
+    },
+    "De’Ja Rogers": {},
+    "David A. Boas": {},
+    "Meryem A. Yücel": {},
+    "Yuanyuan Gao": {}
   },
   "keywords": [
     {
@@ -20,8 +27,7 @@
     },
     {
       "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "subject_scheme": "MeSH"
     },
     {
       "term": "motion artifacts"
@@ -36,14 +42,20 @@
       "term": "ball squeezing"
     },
     {
-      "term": "diffuse optical tomography"
+      "term": "high-density"
+    },
+    {
+      "term": "resting state"
+    },
+    {
+      "term": "accelerometer"
     }
   ],
   "related_identifiers": [
     {
       "identifier": "10.1117/1.nph.10.2.025007",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/on007420",
@@ -51,19 +63,14 @@
       "relation_type": "IsDescribedBy"
     },
     {
-      "identifier": "10.1117/1.NPh.10.2.025007",
-      "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.18112/openneuro.ds007420.v1.0.2",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
       "identifier": "https://nemar.org/dataset/on007420",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.18112/openneuro.ds007420.v1.0.5",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
     }
   ],
   "funding_references": [
@@ -89,5 +96,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "61feae99b181b10be1ec7b124450392cd495b1d6a3c111dda9cd1d85e2f8b6f4"
+  "source_hash": "1fe9e0a11d5a790ea12c1799a0e4cb1dcdb84f903da4d3fa959d763901de3a26"
 }
